@@ -43,6 +43,24 @@ public struct ffi {
     func cJSON_IsNumber(item : *mut cJSON) : int;
 
     @extern
+    func cJSON_IsBool(item : *mut cJSON) : int;
+
+    @extern
+    func cJSON_IsNull(item : *mut cJSON) : int;
+
+    @extern
+    func cJSON_IsArray(item : *mut cJSON) : int;
+
+    @extern
+    func cJSON_IsObject(item : *mut cJSON) : int;
+
+    @extern
+    func cJSON_GetNumberValue(item : *mut cJSON) : double;
+
+    @extern
+    func cJSON_GetStringValue(item : *mut cJSON) : *char;
+
+    @extern
     func cJSON_CreateObject() : *mut cJSON;
 
     @extern

@@ -4,9 +4,13 @@ cJSON bindings for Chemical.
 
 ## Usage
 
-```chemical
-import cJSON
+```chmod
+import "chemicallang/cJSON"
+```
 
+### Example
+
+```chemical
 func main() : int {
     var root = cJSON::ffi::cJSON_CreateObject()
     cJSON::ffi::cJSON_AddItemToObject(root, "name", cJSON::ffi::cJSON_CreateString("Chemical"))
